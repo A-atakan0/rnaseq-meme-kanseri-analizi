@@ -1,0 +1,23 @@
+# Conda environment for this analysis.
+# Versions of the original run were not recorded, so they are not pinned.
+# Create with: conda env create -f environment.yml
+name: rnaseq-breast
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.10
+  - sra-tools
+  - hisat2
+  - samtools
+  - subread        # featureCounts
+  - pandas
+  - numpy
+  - matplotlib
+  - seaborn
+  - scikit-learn
+  - mygene
+  - gseapy
+  - pip
+  - pip:
+      - pydeseq2
