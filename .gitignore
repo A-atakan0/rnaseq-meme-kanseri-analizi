@@ -5,3 +5,7 @@ raw_data/SRR*/
 results/*.bam
 __pycache__/
 *.pyc
+
+# Per-sample featureCounts output (large; regenerate with scripts/align_count_clean.sh).
+# The merged matrix is kept in results/count_matrix.csv.
+results/*_counts.txt
